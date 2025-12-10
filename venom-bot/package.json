@@ -1,0 +1,40 @@
+{
+  "name": "venom-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp bot server using Venom-bot with n8n integration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "pm2:start": "pm2 start index.js --name venom-whatsapp-bot",
+    "pm2:stop": "pm2 stop venom-whatsapp-bot",
+    "pm2:restart": "pm2 restart venom-whatsapp-bot",
+    "pm2:logs": "pm2 logs venom-whatsapp-bot",
+    "pm2:delete": "pm2 delete venom-whatsapp-bot",
+    "clear-session": "rm -rf tokens && echo 'Session cleared'"
+  },
+  "keywords": [
+    "whatsapp",
+    "venom-bot",
+    "n8n",
+    "automation",
+    "chatbot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "venom-bot": "^5.0.19"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
